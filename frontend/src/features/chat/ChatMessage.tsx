@@ -19,7 +19,7 @@ interface ChatMessageProps {
 }
 
 /**
- * One transcript turn. The visitor's question and Cristian's answer are told apart by
+ * One transcript turn. The visitor's question and Aneesh's answer are told apart by
  * side, label, and bubble shape - never by hue alone - so the distinction survives
  * red-green colour-vision deficiency and both themes. The answer is the API's sanitized
  * HTML, revealed a word at a time; it is the real, readable content (not a decorative

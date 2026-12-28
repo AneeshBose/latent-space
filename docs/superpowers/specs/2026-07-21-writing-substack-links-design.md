@@ -8,7 +8,7 @@
 
 Task 12 imagined a full local blog: a `Post` schema with a Markdown body, a loader,
 an index *and* a detail page rendering sanitized rich text with syntax highlighting,
-reading-time helpers, and an RSS feed. Cristian will instead publish on **Substack**, so
+reading-time helpers, and an RSS feed. Aneesh will instead publish on **Substack**, so
 the canonical post — body, code, comments, feed — lives there.
 
 What this site needs is therefore not a blog engine but a **writing index of outbound
@@ -21,7 +21,7 @@ apply.
 It launches **empty**: the machinery ships, zero posts are published, and the page shows
 a confident in-voice empty state plus a "Follow on Substack" call to action.
 
-## Product decisions (confirmed with Cristian)
+## Product decisions (confirmed with Aneesh)
 
 - **Placement:** dedicated `/writing` page with its own nav link, mirroring Projects.
 - **Name:** "Writing" (nav label and heading).
@@ -131,7 +131,7 @@ No `PostDetail`, no `body_html`.
 
 - Semantic list/heading structure, visible focus, WCAG AA contrast, both themes checked.
 - External links carry a non-hue affordance (the ↗ glyph + underline-on-hover), never
-  colour alone — Cristian has red-green CVD.
+  colour alone — Aneesh has red-green CVD.
 - Styled entirely from existing `index.css` tokens; no new palette entries.
 
 ## Date formatting

@@ -14,7 +14,7 @@
 - **No router/API changes:** existing routers stay unprefixed (`/health`, `/projects`, `/chat/entries`). Do not change router paths, response shapes, content, or config precedence.
 - **No `requirements.txt`:** dependencies are `pyproject.toml` + `uv.lock` only.
 - **Python:** 3.12+, Ruff 100-char line length, Google-style docstrings, no module-level docstrings (CLAUDE.md Python style).
-- **Git is Cristian-managed.** Commit steps are written out, but only run them if Cristian is driving execution or has said to commit; otherwise stop at `git add` and report. Use Conventional Commits. When an agent commits, end the message with the `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>` trailer.
+- **Git is Aneesh-managed.** Commit steps are written out, but only run them if Aneesh is driving execution or has said to commit; otherwise stop at `git add` and report. Use Conventional Commits. When an agent commits, end the message with the `Co-Authored-By: Claude Opus 4.8 <noreply@anthropic.com>` trailer.
 - **Content root is `content/`; config is `configs/app.yaml`** — resolved relative to the project base (Vercel's Python runtime sets CWD to the project base). Do not add a path-hardening change unless the first deploy shows content 404s.
 
 ---
@@ -235,11 +235,11 @@ git commit -m "docs(deploy): record Vercel Services as the deploy target"
 
 ### Task 4: First deploy verification checkpoints
 
-Not code — the checklist to run against the first Vercel deployment, and the fallbacks if a checkpoint fails. Execute after Cristian has connected the repo and enabled the Beta permissions.
+Not code — the checklist to run against the first Vercel deployment, and the fallbacks if a checkpoint fails. Execute after Aneesh has connected the repo and enabled the Beta permissions.
 
 **Files:** none.
 
-- [ ] **Step 1: Trigger a deploy** (Cristian's side)
+- [ ] **Step 1: Trigger a deploy** (Aneesh's side)
 
 Push the branch / open a PR so Vercel builds a preview, or run `vercel` locally if the CLI is set up. Confirm both services build (frontend Vite build + backend Python function).
 

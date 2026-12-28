@@ -24,5 +24,6 @@
   "files.associations": {
     "*.jinja": "jinja",
     "*.j2": "jinja"
-  }
+  },
+  "diffEditor.codeLens": true
 }

@@ -19,7 +19,7 @@
 - **CVD-safe:** never encode meaning in hue alone; external-link affordance uses the ↗ glyph (`&#8599;`) + underline, not colour. Check both light and dark themes.
 - **Only pure logic is unit-tested on the frontend** (Node env); component/page correctness is verified by `fe-build` + `fe-lint`, not a DOM test (CLAUDE.md).
 - **Substack URL is unknown:** wire the "Follow" affordance to a `TODO(content)` placeholder in `frontend/src/lib/links.ts`; do not invent a real publication URL.
-- **Conventional Commits**; commit after each task. Do **not** push (Cristian manages his own git).
+- **Conventional Commits**; commit after each task. Do **not** push (Aneesh manages his own git).
 
 ---
 
@@ -782,7 +782,7 @@ git commit -m "feat(frontend): add PostCard for outbound Substack posts"
 In `frontend/src/lib/links.ts`, add inside `EXTERNAL_LINKS` (after `chinchillaPaper`):
 
 ```typescript
-  // TODO(content): Cristian's Substack publication does not exist yet. This points at
+  // TODO(content): Aneesh's Substack publication does not exist yet. This points at
   // Substack's home so the "Follow" affordance is never dead; replace with the real
   // publication URL (e.g. https://<name>.substack.com) when it exists.
   substack: 'https://substack.com/',

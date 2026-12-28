@@ -4,7 +4,7 @@ import { pretokenizeText } from './tokenize'
 
 describe('pretokenizeText', () => {
   it('keeps leading spaces attached to their word', () => {
-    expect(pretokenizeText('Who is Cristian?')).toEqual(['Who', ' is', ' Cristian', '?'])
+    expect(pretokenizeText('Who is Aneesh?')).toEqual(['Who', ' is', ' Aneesh', '?'])
   })
 
   it('splits contractions the way the GPT-2 pattern does', () => {
@@ -23,7 +23,7 @@ describe('pretokenizeText', () => {
   it('is lossless, so the tokens rebuild the source exactly', () => {
     const sources = [
       'GPT-2, 110/110 - cum laude.',
-      "Who is Cristian? He's an NLP engineer.",
+      "Who is Aneesh? He's an NLP engineer.",
       'trailing space ',
       '',
     ]

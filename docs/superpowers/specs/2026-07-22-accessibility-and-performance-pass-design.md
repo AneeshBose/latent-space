@@ -49,7 +49,7 @@ reviewed and merged on its own:
 - **CI:** `main-validate.yaml` runs the Python validation composite action only. **The
   frontend has no CI coverage** (no lint/test/build/e2e).
 
-## Decisions (confirmed with Cristian)
+## Decisions (confirmed with Aneesh)
 
 - **Shareability:** client-side per-page meta **+** static Open Graph/Twitter defaults in
   `index.html` **+** `robots.txt` + `sitemap.xml`. No SSR/prerender; the deploy model is
@@ -104,7 +104,7 @@ reviewed and merged on its own:
   home `<h1>`; `/projects`, `/writing`, `/resume`, 404 each need one), logical `h2`/`h3`
   order, and that every page's primary region sits in `<main>`.
 - **Contrast** — verify WCAG AA on text and interactive states in **both** themes; fix any
-  failures by adjusting lightness (never hue alone — Cristian has red-green CVD).
+  failures by adjusting lightness (never hue alone — Aneesh has red-green CVD).
 
 ### Automated checks
 

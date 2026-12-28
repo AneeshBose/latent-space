@@ -6,7 +6,7 @@ SERVICE = TokenizerService(tiktoken.get_encoding("gpt2"))
 
 
 def test_tokenizes_the_hero_prompt_with_real_gpt2_ids():
-    result = SERVICE.tokenize("Who is Cristian?")
+    result = SERVICE.tokenize("Who is Aneesh?")
 
     assert result.token_count == 5
     assert result.word_count == 3

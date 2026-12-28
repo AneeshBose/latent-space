@@ -7,7 +7,7 @@
 ## Summary
 
 Task 03 decided a **two-container Docker Compose topology** (FastAPI backend + nginx edge)
-and deferred the host, listing VPS / Fly / Render / Railway as candidates. Cristian is now
+and deferred the host, listing VPS / Fly / Render / Railway as candidates. Aneesh is now
 deploying on **Vercel**, which does not run that compose topology — Vercel runs a static
 frontend plus serverless functions. So this supersedes the *deploy target* of task 03 (not
 its acceptance goals): one public URL, deploy-on-push, `/health` reachable.
@@ -22,7 +22,7 @@ The Docker/compose stack and the GHCR image workflow are **not** deleted — the
 valid for local dev and for the alternate container-host path. They are simply not how
 Vercel consumes the app.
 
-## Decisions (confirmed with Cristian)
+## Decisions (confirmed with Aneesh)
 
 - **Platform:** Vercel Services, superseding the compose topology as the deploy target.
 - **Repo layout:** Python stays at the repo root; backend service `root: "."`, frontend
@@ -138,7 +138,7 @@ assets are not clobbered.
 - `$schema` is intentionally omitted: the published schema at `openapi.vercel.sh/vercel.json`
   does not yet list the Beta `services` key, so including it would red-underline valid config.
 
-## Deploy setup (Cristian's side — cannot be scripted here)
+## Deploy setup (Aneesh's side — cannot be scripted here)
 
 - Enable the **Services** and **Python runtime** permissions (both Beta, permission-gated)
   on the Vercel account/team.

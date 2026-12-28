@@ -1,10 +1,10 @@
 [project]
 name = "latent_space"
 version = "0.0.1"
-description = "Cristian Spagnuolo's personal site: portfolio, lab notebook, and applied-ML performance art."
+description = "Aneesh Bose's personal site: portfolio, lab notebook, and applied-ML performance art."
 readme = "README.md"
 license = { text = "MIT" }
-authors = [ { name = "Cristian Spagnuolo", email = "cristian.c.spagnuolo@gmail.com" } ]
+authors = [ { name = "Aneesh Bose", email = "cristian.c.spagnuolo@gmail.com" } ]
 requires-python = ">=3.12"
 dependencies = [
     "pydantic>=2.11.7",

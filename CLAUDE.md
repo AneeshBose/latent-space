@@ -1,7 +1,7 @@
 # latent-space
 
-latent-space is Cristian Spagnuolo's personal site: part portfolio, part lab notebook,
-part applied-ML performance art. It should answer "Who is Cristian and what does he
+latent-space is Aneesh Bose's personal site: part portfolio, part lab notebook,
+part applied-ML performance art. It should answer "Who is Aneesh and what does he
 build?" in a voice that a PDF resume cannot.
 
 The product is a FastAPI backend and a Vite/React/TypeScript frontend. Some repository
@@ -18,7 +18,7 @@ way engineers who genuinely enjoy language models talk to one another.
 - Make jokes like a good docstring or conference talk: technically grounded, one beat,
   then move on. Do not explain them or use generic portfolio buzzwords.
 - Self-deprecation may target training losses, overfitting, or hallucinations, but never
-  Cristian's actual competence.
+  Aneesh's actual competence.
 - Apply the voice to microcopy, errors, empty states, and 404s as well as headline copy.
 
 Prefer the sentence written by someone who finds this work genuinely fun over the one
@@ -41,7 +41,7 @@ These are product requirements, not optional decoration.
 
 ### Forward-pass hero
 
-The landing page animates a prompt such as "Who is Cristian?" through the pipeline of a
+The landing page animates a prompt such as "Who is Aneesh?" through the pipeline of a
 named real architecture (GPT-2 124M, in `features/forward-pass-hero/architecture.ts`) and
 streams the bio token by token. Phases follow real inference: tokenize, one parallel
 prefill pass that fills the KV cache, then one decode pass per token. Playback is
@@ -114,7 +114,7 @@ gate the bio, projects, or resume behind JavaScript or animation completion.
 - Check both themes before calling visual work done. A low-alpha wash of a mid-tone over a
   light panel disappears entirely over a dark one, so tints need a `dark:` variant rather
   than one opacity that "should" work for both.
-- Cristian has a red-green colour-vision deficiency. Never encode a distinction in hue
+- Aneesh has a red-green colour-vision deficiency. Never encode a distinction in hue
   alone: separate states by lightness, shape, or an outline as well, and keep two tints
   that must be told apart out of the same narrow hue band.
 - Reuse the primitives in `frontend/src/components/`; `TokenChip` is the recurring token

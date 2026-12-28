@@ -23,7 +23,7 @@ def client() -> Iterator[TestClient]:
 
 
 def test_tokenize_returns_real_gpt2_tokens_and_counts(client: TestClient):
-    response = client.post("/tokenize", json={"text": "Who is Cristian?"})
+    response = client.post("/tokenize", json={"text": "Who is Aneesh?"})
 
     assert response.status_code == 200
     body = response.json()

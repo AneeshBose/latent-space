@@ -12,7 +12,7 @@ export const CHAT_COPY = {
     "That one's out of distribution. There's no live model back here - just answers I " +
     "actually wrote - so instead of bluffing, here's what I can talk about:",
   userLabel: 'You',
-  assistantLabel: 'Cristian',
+  assistantLabel: 'Aneesh',
 } as const
 
 export const THINKING_HOOKS: Readonly<Record<string, string>> = {

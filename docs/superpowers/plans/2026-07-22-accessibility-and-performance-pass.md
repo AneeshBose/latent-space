@@ -16,7 +16,7 @@
 - **Tailwind v4 tokens only** (defined in `frontend/src/index.css`). Preserve the sky-blue brand palette. No new palette entries.
 - **Red-green CVD:** never encode a distinction in hue alone; separate by lightness/shape/outline. Check **both** light and dark themes before calling visual work done.
 - **Do not invent the public host.** The custom domain/TLS are undecided (CLAUDE.md). `og:url`, absolute `og:image`, and absolute sitemap `<loc>`s are left as `TODO(deploy)` and ship relative for now.
-- **Commit per task on feature branch `refactor/accessibility-and-seo`.** Stage only the files this task changed — exactly the paths in its Commit step — and never `git add -A`/`git add .`. Do NOT touch or stage unrelated working-tree changes: the hero-diagram WIP (`frontend/src/features/forward-pass-hero/diagram/LogitsPanel.tsx`, `MlpPanel.tsx`, `layout.ts`) and the docs files. Never `git push`. Cristian controls the merge to main.
+- **Commit per task on feature branch `refactor/accessibility-and-seo`.** Stage only the files this task changed — exactly the paths in its Commit step — and never `git add -A`/`git add .`. Do NOT touch or stage unrelated working-tree changes: the hero-diagram WIP (`frontend/src/features/forward-pass-hero/diagram/LogitsPanel.tsx`, `MlpPanel.tsx`, `layout.ts`) and the docs files. Never `git push`. Aneesh controls the merge to main.
 - **Commands run from `frontend/`** unless stated. `make` targets run from the repo root.
 - Frontend changes must keep `make fe-lint`, `make fe-test`, and `make fe-build` green.
 
@@ -238,7 +238,7 @@ import { Link } from 'react-router-dom'
 import { buttonClassName } from '../components/button-variants'
 
 /**
- * The catch-all 404. Deliberately minimal (Cristian's request): the logo, the error, and one
+ * The catch-all 404. Deliberately minimal (Aneesh's request): the logo, the error, and one
  * way back. A static SPA cannot set a real 404 HTTP status without server involvement, so this
  * is a friendly rendered 404, not a status code.
  */
@@ -808,9 +808,9 @@ Create `frontend/src/lib/pageMeta.ts`:
 /** Per-route document titles and descriptions. Authored copy, kept out of components. */
 export const PAGE_META = {
   home: {
-    title: 'latent-space — Cristian C. Spagnuolo',
+    title: 'latent-space — Aneesh Bose',
     description:
-      'Cristian C. Spagnuolo, NLP engineer: I make language models run faster, fit in less GPU memory, and stop confidently inventing things. Part portfolio, part lab notebook.',
+      'Aneesh Bose, NLP engineer: I make language models run faster, fit in less GPU memory, and stop confidently inventing things. Part portfolio, part lab notebook.',
   },
   projects: {
     title: 'Projects — latent-space',
@@ -823,9 +823,9 @@ export const PAGE_META = {
       'Notes from the lab notebook: training runs, papers I could not stop thinking about, and the occasional LLM tangent. Published on Substack.',
   },
   resume: {
-    title: 'Resume — Cristian C. Spagnuolo',
+    title: 'Resume — Aneesh Bose',
     description:
-      'The formal version: roles, dates, and grades for Cristian C. Spagnuolo, NLP engineer in Lugano. Downloadable PDF and direct contact links.',
+      'The formal version: roles, dates, and grades for Aneesh Bose, NLP engineer in Lugano. Downloadable PDF and direct contact links.',
   },
   notFound: {
     title: '404 — latent-space',
@@ -983,14 +983,14 @@ In `frontend/index.html`, inside `<head>` immediately after the existing `<meta 
          never run the SPA. React sets richer per-page <title>/<meta> at runtime for Google. -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="latent-space" />
-    <meta property="og:title" content="latent-space — Cristian C. Spagnuolo" />
+    <meta property="og:title" content="latent-space — Aneesh Bose" />
     <meta
       property="og:description"
       content="NLP engineer. I make language models run faster, fit in less GPU memory, and stop confidently inventing things. Part portfolio, part lab notebook."
     />
     <meta property="og:image" content="/og-image.png" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="latent-space — Cristian C. Spagnuolo" />
+    <meta name="twitter:title" content="latent-space — Aneesh Bose" />
     <meta
       name="twitter:description"
       content="NLP engineer. Part portfolio, part lab notebook, part applied-ML performance art."
@@ -1080,7 +1080,7 @@ const html = `<!doctype html><html><body style="margin:0">
     flex-direction:column;justify-content:center;gap:28px;background:#0b1220;color:#e8eef7;
     font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif">
     <div style="font-family:ui-monospace,'JetBrains Mono',monospace;font-size:30px;color:#38bdf8">&gt;_ latent-space</div>
-    <div style="font-size:82px;font-weight:700;letter-spacing:-1.5px;line-height:1.02">Cristian C. Spagnuolo</div>
+    <div style="font-size:82px;font-weight:700;letter-spacing:-1.5px;line-height:1.02">Aneesh Bose</div>
     <div style="font-size:36px;line-height:1.3;color:#93c5fd">NLP engineer · part portfolio, part lab<br/>notebook, part applied-ML performance art.</div>
   </div>
 </body></html>`
@@ -1409,7 +1409,7 @@ import { expect, test } from '@playwright/test'
 import { stubApi } from './fixtures/content'
 
 // The stable opening of CANONICAL_BIO (content.ts) and the index.html <noscript> fallback.
-const BIO_PHRASE = "Hi, I'm Cristian, and this is my latent space."
+const BIO_PHRASE = "Hi, I'm Aneesh, and this is my latent space."
 
 test('home renders the canonical bio in the main region', async ({ page }) => {
   await stubApi(page)
@@ -1421,7 +1421,7 @@ test('the bio is present without JavaScript (crawlable)', async ({ browser }) =>
   const context = await browser.newContext({ javaScriptEnabled: false })
   const page = await context.newPage()
   await page.goto('/')
-  await expect(page.getByRole('heading', { name: 'Who is Cristian?' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Who is Aneesh?' })).toBeVisible()
   await expect(page.getByText(BIO_PHRASE)).toBeVisible()
   await context.close()
 })

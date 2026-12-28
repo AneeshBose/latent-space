@@ -2,8 +2,8 @@
 
 # latent-space
 
-Cristian Spagnuolo's personal site: part portfolio, part lab notebook, part applied-ML
-performance art. It answers "Who is Cristian and what does he build?" in a voice a PDF
+Aneesh Bose's personal site: part portfolio, part lab notebook, part applied-ML
+performance art. It answers "Who is Aneesh and what does he build?" in a voice a PDF
 resume cannot.
 
 The product is a **FastAPI** backend that loads, validates, sanitizes, and serves authored

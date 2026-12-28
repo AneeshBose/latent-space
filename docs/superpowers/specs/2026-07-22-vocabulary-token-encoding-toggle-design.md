@@ -4,7 +4,7 @@ Date: 2026-07-22
 
 ## Summary
 
-The home page "vocabulary" section renders Cristian's skills and tooling as monospace
+The home page "vocabulary" section renders Aneesh's skills and tooling as monospace
 token chips ("The tokens in my vocabulary"). This adds a **"For Humans" / "For LLMs" toggle**
 over that grid. In the default "For Humans" view each chip shows the word as today. In the
 "For LLMs" view each chip shows the **real GPT-2 BPE token IDs** for that word — the integer
@@ -162,7 +162,7 @@ radios labelled "For Humans" (default, checked) and "For LLMs":
 
 - Native radio keyboard semantics (arrow keys move, focus visible).
 - The selected option is distinguished by **indicator position and weight**, never by hue
-  alone (Cristian has red-green CVD); the two options must also be legible when told apart by
+  alone (Aneesh has red-green CVD); the two options must also be legible when told apart by
   lightness/shape.
 - `role="radiogroup"` with an accessible label (for example `aria-label="Token view"`).
 

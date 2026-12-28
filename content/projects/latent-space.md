@@ -23,7 +23,7 @@ draft: false
 ---
 
 Yes, this one. Part portfolio, part lab notebook, part applied-ML performance art. The
-landing page runs *"Who is Cristian?"* through a real **GPT-2 124M** pipeline - tokenize,
+landing page runs *"Who is Aneesh?"* through a real **GPT-2 124M** pipeline - tokenize,
 one prefill pass to fill the KV cache, one decode pass per token - and streams the bio out,
 scrubbable like a video. A PDF resume cannot do a forward pass. Most of this got built on
 vacation, at night: dedication or diagnosis, undecided.

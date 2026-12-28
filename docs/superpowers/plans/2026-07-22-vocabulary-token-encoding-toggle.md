@@ -14,7 +14,7 @@
 - **No browser tokenizer:** Never ship BPE merges or the 50k vocabulary to the frontend. The bundle receives only precomputed integer IDs. `tiktoken` is a **dev** dependency, commit-time only.
 - **Authoritative encoding:** Token IDs come from `tiktoken.get_encoding("gpt2")` — GPT-2 124M's byte-level BPE. IDs must be integers in `[0, 50257)`.
 - **Accessibility:** Keyboard-operable, visible focus, respects reduced motion, WCAG AA. Core content (the words) must render with no JavaScript.
-- **CVD-safe:** Cristian has red-green colour-vision deficiency. Never encode a distinction by hue alone — separate the toggle's selected state by fill/lightness and font weight, not colour.
+- **CVD-safe:** Aneesh has red-green colour-vision deficiency. Never encode a distinction by hue alone — separate the toggle's selected state by fill/lightness and font weight, not colour.
 - **Python style:** Type every signature, concise Google-style docstrings, no module docstring, standard `logging` (never `print`), 100-char lines, narrow exceptions.
 - **Frontend verification:** `make fe-lint`, `make fe-test`, `make fe-build`. **Python verification:** `make format-check`, `make lint`, `make lint-doc`.
 

@@ -6,7 +6,7 @@ export const EXTERNAL_LINKS = {
   gpt2Model: 'https://huggingface.co/openai-community/gpt2',
   /** The Smol Training Playbook, whose hero banner the chat's opener replots (CC-BY 4.0). */
   smolPlaybook: 'https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook',
-  // TODO(content): Cristian's Substack publication does not exist yet. This points at
+  // TODO(content): Aneesh's Substack publication does not exist yet. This points at
   // Substack's home so the "Follow" affordance is never dead; replace with the real
   // publication URL (e.g. https://<name>.substack.com) when it exists.
   substack: 'https://substack.com/',

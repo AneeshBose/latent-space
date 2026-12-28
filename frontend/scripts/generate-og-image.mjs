@@ -10,7 +10,7 @@ const html = `<!doctype html><html><body style="margin:0">
     flex-direction:column;justify-content:center;gap:28px;background:#0b1220;color:#e8eef7;
     font-family:ui-sans-serif,system-ui,-apple-system,'Segoe UI',sans-serif">
     <div style="font-family:ui-monospace,'JetBrains Mono',monospace;font-size:30px;color:#38bdf8">&gt;_ latent-space</div>
-    <div style="font-size:82px;font-weight:700;letter-spacing:-1.5px;line-height:1.02">Cristian C. Spagnuolo</div>
+    <div style="font-size:82px;font-weight:700;letter-spacing:-1.5px;line-height:1.02">Aneesh Bose</div>
     <div style="font-size:36px;line-height:1.3;color:#93c5fd">NLP engineer · part portfolio, part lab<br/>notebook, part applied-ML performance art.</div>
   </div>
 </body></html>`

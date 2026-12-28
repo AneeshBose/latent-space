@@ -5,7 +5,7 @@ import { buttonClassName } from '../components/button-variants'
 import { PAGE_META } from '../lib/pageMeta'
 
 /**
- * The catch-all 404. Deliberately minimal (Cristian's request): the logo, the error, and one
+ * The catch-all 404. Deliberately minimal (Aneesh's request): the logo, the error, and one
  * way back. A static SPA cannot set a real 404 HTTP status without server involvement, so this
  * is a friendly rendered 404, not a status code.
  */

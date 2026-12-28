@@ -28,7 +28,7 @@ const OUTPUT = toTokens('Hi there')
 const VOCABULARY = buildDistractorVocabulary(OUTPUT)
 
 describe('attentionEdgesForStep', () => {
-  const context = toContext('Who is Cristian?')
+  const context = toContext('Who is Aneesh?')
   const edges = attentionEdgesForStep(context, context.length - 1, 0)
 
   it('emits one weight per head per key in the window', () => {
@@ -50,7 +50,7 @@ describe('attentionEdgesForStep', () => {
         .filter((edge) => edge.head === head)
         .reduce((best, edge) => (edge.weight > best.weight ? edge : best)).keyIndex
     expect(peakKeyFor(0)).toBe(context.length - 1)
-    expect(context[peakKeyFor(1)].text.trim()).toBe('Cristian')
+    expect(context[peakKeyFor(1)].text.trim()).toBe('Aneesh')
   })
 
   it('returns nothing when there is no context yet', () => {
