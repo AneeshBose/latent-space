@@ -3,7 +3,7 @@ import { expect, test } from '@playwright/test'
 import { stubApi } from './fixtures/content'
 
 // The stable opening of CANONICAL_BIO (content.ts) and the index.html <noscript> fallback.
-const BIO_PHRASE = "Hi, I'm Aneesh, and this is my latent space."
+const BIO_PHRASE = "Hi, I'm Aneesh, and this is my personal space."
 
 test('home renders the canonical bio in the main region', async ({ page }) => {
   await stubApi(page)

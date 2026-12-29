@@ -65,8 +65,8 @@ export function ResumePage() {
           Get in touch
         </h2>
         <p className="text-muted">
-          A role, a collaboration, or just to say the loss curve looks nice. Based in Lugano,
-          Switzerland.
+          A role, a collaboration, or just to say the loss curve looks nice. Based in Bengaluru,
+          India.
         </p>
         <ul className="space-y-2.5">
           {CONTACT_LINKS.map((link) => (

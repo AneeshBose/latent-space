@@ -3,7 +3,7 @@ export const PAGE_META = {
   home: {
     title: 'latent-space - Aneesh Bose',
     description:
-      'Aneesh Bose, NLP engineer: I make language models run faster, fit in less GPU memory, and stop confidently inventing things. Part portfolio, part lab notebook.',
+      'Aneesh Bose, Senior Applied Scientist: I tune open source LLMs for catalog-scale item relations and large scale inference. Part portfolio, part lab notebook.',
   },
   projects: {
     title: 'Projects - latent-space',
@@ -18,7 +18,7 @@ export const PAGE_META = {
   resume: {
     title: 'Resume - Aneesh Bose',
     description:
-      'The formal version: roles, dates, and grades for Aneesh Bose, NLP engineer in Lugano. Downloadable PDF and direct contact links.',
+      'The formal version: roles, dates, and grades for Aneesh Bose, Senior Applied Scientist in Bengaluru. Downloadable PDF and direct contact links.',
   },
   notFound: {
     title: '404 - latent-space',
