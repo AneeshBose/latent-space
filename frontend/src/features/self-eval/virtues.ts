@@ -17,8 +17,8 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
   {
     label: 'Racquet sports',
     axisLabel: 'Racquet<br>sports',
-    rating: 10,
-    caption: 'My drug. Self-reported SOTA, reproducible at any court/table near you.',
+    rating: 8,
+    caption: 'Self-reported SOTA, reproducible at any court/table near you.',
     polarity: 'positive',
   },
   {
@@ -26,7 +26,7 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
     axisLabel: 'F1:<br> Score & Sport',
     rating: 9,
     caption:
-      'Love a high F1 score, but adore Max Verstappen in a Redbull car.',
+      'Love a high F1 score and a Max Verstappen in a Redbull car.',
     polarity: 'positive',
   },
   {
@@ -39,14 +39,14 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
   {
     label: 'Knowing when to start',
     axisLabel: 'Knowing<br>when to start',
-    rating: 3,
+    rating: 8,
     caption: 'Real cold start problem, weights warmup till almost fried.',
     polarity: 'negative',
   },
   {
     label: 'Obsession beats talent',
     axisLabel: 'Obsession<br>beats talent',
-    rating: 8,
+    rating: 10,
     caption:
       'No innate-talent parameter found at initialization. Compensated with obsession; it compounds.',
     polarity: 'positive',
@@ -54,23 +54,24 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
   {
     label: 'Walks + pop music',
     axisLabel: 'Walks +<br>pop music',
-    rating: 8,
-    caption: 'Tried it once in the hills. Understood recursion without a base case then.',
+    rating: 7,
+    caption: 'Tried it once at a beach sunset. Understood recursion without a base case then.',
     polarity: 'positive',
   },
   {
-    label: 'Seeks a bigger pond',
-    axisLabel: 'Seeks a<br>bigger pond',
-    rating: 8,
+    label: 'Does not settle for local optima',
+    axisLabel: 'No local optima',
+    rating: 7,
     caption:
-      'If I am the smartest person in the room, I change room. The gradient is steeper next to better people.',
+      'Comfort zone is addictive, gradients are steeper closer to smarter people.',
     polarity: 'positive',
   },
   {
-    label: 'R tolerance',
-    axisLabel: 'R<br>tolerance',
-    rating: 1,
-    caption: 'I built my girlfriend an entire ML framework so one R installation could be retired.',
+    label: 'C/C++ tolerance',
+    axisLabel: 'C/C++<br>tolerance',
+    rating: 3,
+    caption:
+      'Faster than Python, but manual memory management and occasional segfaults are a tax I pay grudgingly.',
     polarity: 'negative',
   },
   {
@@ -84,7 +85,7 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
   {
     label: 'Selling myself',
     axisLabel: 'Selling<br>myself',
-    rating: 4,
+    rating: 5,
     caption: 'Chronically underfit. This entire website is the fine-tuning run.',
     polarity: 'negative',
   },
@@ -93,15 +94,15 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
     axisLabel: 'Buzzword<br>tolerance',
     rating: 1,
     caption:
-      '"Passionate about synergy" fails to parse. If there is no number under the claim, it is an opinion.',
+      '"Synergized the team" fails to parse. If there is no number under the claim, it is merely an opinion.',
     polarity: 'negative',
   },
   {
-    label: 'Gym bro',
-    axisLabel: 'Gym<br>bro',
+    label: 'Gym',
+    axisLabel: 'Gym',
     rating: 6,
     caption: 'Peak shape is in an old checkpoint. Training has resumed - warm restart, higher peak.',
-    polarity: 'positive',
+    polarity: 'negative',
   },
 ]
 
@@ -111,5 +112,4 @@ export const STRENGTHS_CAPTION =
 
 /** The framing line under the quirks radar: the axes I lean away from, on the same 1-10 scale. */
 export const QUIRKS_CAPTION =
-  'The axes I lean away from, on the same scale: 1 is less, 10 is more. ' +
-  'A radius this small is a feature, not an underfit.'
+  'The axes I lean away from, on the same scale: 1 is less, 10 is more. '
