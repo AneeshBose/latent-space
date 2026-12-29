@@ -18,10 +18,9 @@ describe('divergingValue', () => {
     expect(divergingValue(virtue({ rating: 10, polarity: 'positive' }))).toBe(10)
   })
 
-  it('scales a negative score by its distance from a perfect ten, pointing down', () => {
-    // A proud 1/10 leans hard: 10 - 1 = 9 of magnitude, on the negative side.
-    expect(divergingValue(virtue({ rating: 1, polarity: 'negative' }))).toBe(-(VIRTUE_SCALE_MAX - 1))
-    expect(divergingValue(virtue({ rating: 4, polarity: 'negative' }))).toBe(-6)
+  it('keeps a negative score at its own magnitude, pointing down', () => {
+    expect(divergingValue(virtue({ rating: 1, polarity: 'negative' }))).toBe(-1)
+    expect(divergingValue(virtue({ rating: 4, polarity: 'negative' }))).toBe(-4)
   })
 })
 
@@ -36,12 +35,10 @@ describe('splitRadarAxes', () => {
     expect(ordered).toEqual([...positives, ...negatives])
   })
 
-  it('plots positives at their score and negatives at their distance from a perfect ten', () => {
+  it('plots every axis at its own score, 1 for less and 10 for more', () => {
     const { ordered } = splitRadarAxes(ENGINEERING_VIRTUES)
     for (const axis of ordered) {
-      const expected =
-        axis.polarity === 'positive' ? axis.rating : VIRTUE_SCALE_MAX - axis.rating
-      expect(axis.magnitude).toBe(expected)
+      expect(axis.magnitude).toBe(axis.rating)
       expect(axis.magnitude).toBeGreaterThanOrEqual(0)
       expect(axis.magnitude).toBeLessThanOrEqual(VIRTUE_SCALE_MAX)
     }

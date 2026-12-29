@@ -1,12 +1,11 @@
-import { VIRTUE_SCALE_MAX, type EngineeringVirtue, type VirtuePolarity } from './virtues'
+import type { EngineeringVirtue, VirtuePolarity } from './virtues'
 
 /**
- * The score a virtue contributes on a signed axis. A positive virtue keeps its raw score;
- * a negative one is scaled by its distance from a perfect ten (`VIRTUE_SCALE_MAX - rating`)
- * and turns negative, so a proud 1/10 reads as a strong lean rather than a stub.
+ * The score a virtue contributes on a signed axis. Every axis reads the same way, 1 for
+ * less and 10 for more; a negative virtue keeps its raw score and only points down.
  */
 export function divergingValue(virtue: EngineeringVirtue): number {
-  return virtue.polarity === 'positive' ? virtue.rating : -(VIRTUE_SCALE_MAX - virtue.rating)
+  return virtue.polarity === 'positive' ? virtue.rating : -virtue.rating
 }
 
 /** One radar spoke: the virtue plus the radius it reaches, in the shared 0-`VIRTUE_SCALE_MAX` unit. */
@@ -16,7 +15,7 @@ export interface RadarAxis {
   readonly rating: number
   readonly caption: string
   readonly polarity: VirtuePolarity
-  /** `|divergingValue|`: a positive spoke reaches its score, a negative one its distance from ten. */
+  /** `|divergingValue|`: every spoke reaches its own score. */
   readonly magnitude: number
 }
 

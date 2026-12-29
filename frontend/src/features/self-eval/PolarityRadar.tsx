@@ -30,8 +30,8 @@ const RADAR_COLORS = {
 
 /**
  * One side of the self-eval as a radar: the strengths (positive) or the quirks (negative) as a
- * single `scatterpolar` polygon over their own spokes. Quirk spokes plot distance from a perfect
- * ten, so a proud 1/10 reaches the rim. Default-exported and lazy so Plotly stays off the main
+ * single `scatterpolar` polygon over their own spokes. Every spoke plots its own score, 1 for
+ * less and 10 for more. Default-exported and lazy so Plotly stays off the main
  * bundle; colours and axes are read from CSS variables and the effect re-runs on theme or
  * polarity change. The figure is `aria-hidden`; `SelfEvalSection`'s list carries the numbers for
  * assistive tech.

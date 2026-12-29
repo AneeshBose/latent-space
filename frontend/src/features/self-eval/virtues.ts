@@ -1,7 +1,7 @@
 /** Whether high is the aspirational end of an axis (`positive`) or the low, self-deprecating end (`negative`). */
 export type VirtuePolarity = 'positive' | 'negative'
 
-/** One axis of the engineering-virtues radar: a stance or habit, self-scored 0-10. */
+/** One axis of the engineering-virtues radar: a stance or habit, self-scored 1-10. */
 export interface EngineeringVirtue {
   readonly label: string
   readonly axisLabel: string
@@ -15,48 +15,48 @@ export const VIRTUE_SCALE_MAX = 10
 
 export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
   {
-    label: 'Table football',
-    axisLabel: 'Table<br>football',
+    label: 'Racquet sports',
+    axisLabel: 'Racquet<br>sports',
     rating: 10,
-    caption: 'My drug. Self-reported SOTA, reproducible at any bar table, any time.',
+    caption: 'My drug. Self-reported SOTA, reproducible at any court/table near you.',
     polarity: 'positive',
   },
   {
-    label: 'Chromatic ability',
-    axisLabel: 'Chromatic<br>ability',
-    rating: 1,
-    caption:
-      'Red-green deficiency. Failed the army eye exam, got rerouted into engineering. Best hardware limitation I own.',
-    polarity: 'negative',
-  },
-  {
-    label: 'Dragon Ball: Sparking! Zero',
-    axisLabel: 'Dragon Ball:<br>Sparking! Zero',
+    label: 'F1 - A score and a sport',
+    axisLabel: 'F1:<br> Score & Sport',
     rating: 9,
-    caption: 'Peer-reviewed. Ask Federico for a reference.',
+    caption:
+      'Love a high F1 score, but adore Max Verstappen in a Redbull car.',
     polarity: 'positive',
   },
   {
-    label: 'Knowing when to stop',
-    axisLabel: 'Knowing<br>when to stop',
+    label: 'Dragon Ball Z/Super/GT',
+    axisLabel: 'Dragon Ball Z/<br>Super/GT',
+    rating: 8,
+    caption: 'I eat like Goku, fight like Bulma. Remember the Goku v Jiren fight with 99% recall.',
+    polarity: 'positive',
+  },
+  {
+    label: 'Knowing when to start',
+    axisLabel: 'Knowing<br>when to start',
     rating: 3,
-    caption: 'Ask my thesis: eighteen months in the optimization trap. Patched; regressions occur.',
+    caption: 'Real cold start problem, weights warmup till almost fried.',
     polarity: 'negative',
   },
   {
     label: 'Obsession beats talent',
     axisLabel: 'Obsession<br>beats talent',
-    rating: 9,
+    rating: 8,
     caption:
       'No innate-talent parameter found at initialization. Compensated with obsession; it compounds.',
     polarity: 'positive',
   },
   {
-    label: 'Doing nothing',
-    axisLabel: 'Doing<br>nothing',
-    rating: 2,
-    caption: 'Tried it once, on a beach. The process kept spawning background jobs.',
-    polarity: 'negative',
+    label: 'Walks + pop music',
+    axisLabel: 'Walks +<br>pop music',
+    rating: 8,
+    caption: 'Tried it once in the hills. Understood recursion without a base case then.',
+    polarity: 'positive',
   },
   {
     label: 'Seeks a bigger pond',
@@ -107,9 +107,9 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
 
 /** The framing line under the strengths radar: the axes I lean into. */
 export const STRENGTHS_CAPTION =
-  'The axes I lean into, self-scored 0-10 on a training set of one. Overfitting is the point.'
+  'The axes I lean into, self-scored 1-10 on a training set of one. Overfitting is the point.'
 
-/** The framing line under the quirks radar: the axes I lean away from, on an inverted scale. */
+/** The framing line under the quirks radar: the axes I lean away from, on the same 1-10 scale. */
 export const QUIRKS_CAPTION =
-  'The axes I lean away from, plotted inverted - the worse the score, the closer to the rim. ' +
-  'A 1/10 this stable has earned the full radius.'
+  'The axes I lean away from, on the same scale: 1 is less, 10 is more. ' +
+  'A radius this small is a feature, not an underfit.'
