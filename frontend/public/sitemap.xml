@@ -2,8 +2,8 @@
 <!-- Per-project/-post detail URLs are omitted deliberately: they are reachable via in-page
      links and would couple this static file to backend content. -->
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.cris96spa-latent-space.com/</loc></url>
-  <url><loc>https://www.cris96spa-latent-space.com/projects</loc></url>
-  <url><loc>https://www.cris96spa-latent-space.com/writing</loc></url>
-  <url><loc>https://www.cris96spa-latent-space.com/resume</loc></url>
+  <url><loc>https://aneeshbose.vercel.app/</loc></url>
+  <url><loc>https://aneeshbose.vercel.app/projects</loc></url>
+  <url><loc>https://aneeshbose.vercel.app/writing</loc></url>
+  <url><loc>https://aneeshbose.vercel.app/resume</loc></url>
 </urlset>

@@ -1,4 +1,4 @@
-[![Live site](https://img.shields.io/badge/live-cris96spa--latent--space.com-2ea043?style=flat-square&logo=vercel&logoColor=white)](https://www.cris96spa-latent-space.com/) [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue?style=flat-square&logo=github)](https://cris96spa.github.io/latent-space/)
+[![Live site](https://img.shields.io/badge/live-aneeshbose.vercel.app-2ea043?style=flat-square&logo=vercel&logoColor=white)](https://aneeshbose.vercel.app/) [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue?style=flat-square&logo=github)](https://cris96spa.github.io/latent-space/)
 
 # latent-space
 
@@ -57,7 +57,7 @@ built frontend and proxies `/api` to the backend.
 
 ## Deploy
 
-The site is live at **[www.cris96spa-latent-space.com](https://www.cris96spa-latent-space.com/)**,
+The site is live at **[aneeshbose.vercel.app](https://aneeshbose.vercel.app/)**,
 deployed on **Vercel** as a single project using [Vercel Services](https://vercel.com/docs/services):
 
 - a static **Vite** frontend service (`frontend/`), and

@@ -186,5 +186,5 @@ cannot enforce them.
   dependency.
 - Do not silently change public URLs, API response shapes, metadata, or configuration
   precedence.
-- The canonical public host is `https://www.cris96spa-latent-space.com/` (www subdomain, over
+- The canonical public host is `https://aneeshbose.vercel.app/` (www subdomain, over
   HTTPS). Do not invent deployment-automation details that are not documented in the repository.

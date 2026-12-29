@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.cris96spa-latent-space.com/sitemap.xml
+Sitemap: https://aneeshbose.vercel.app/sitemap.xml

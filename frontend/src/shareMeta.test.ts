@@ -8,7 +8,7 @@ const read = (relative: string) =>
 
 describe('shareability metadata', () => {
   // Crawlers and social scrapers need absolute URLs; relative paths are ignored.
-  const CANONICAL_ORIGIN = 'https://www.cris96spa-latent-space.com'
+  const CANONICAL_ORIGIN = 'https://aneeshbose.vercel.app'
 
   it('index.html declares Open Graph and Twitter card tags with the canonical URL', () => {
     const html = read('../index.html')
