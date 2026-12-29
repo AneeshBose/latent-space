@@ -1,6 +1,6 @@
 site_name: latent-space docs
 site_description: Architecture and development notes for Aneesh Bose's personal site
-site_url: https://cris96spa.github.io/latent-space/
+site_url: https://aneeshbose.github.io/latent-space/
 
 # Configuration
 theme:
@@ -83,9 +83,9 @@ extra:
     provider: mike
   social:
     - icon: fontawesome/brands/github
-      link: https://github.com/cris96spa
+      link: https://github.com/aneeshbose
     - icon: fontawesome/brands/linkedin
-      link: https://www.linkedin.com/in/cristian-c-spagnuolo/
+      link: https://linkedin.com/in/aneeshbose
 
 extra_javascript:
   - javascripts/mathjax.js

@@ -22,5 +22,5 @@ test('the résumé PDF downloads with its stable filename', async ({ page }) => 
     page.waitForEvent('download'),
     page.getByRole('link', { name: /download pdf/i }).click(),
   ])
-  expect(download.suggestedFilename()).toBe('Cristian_C_Spagnuolo_CV.pdf')
+  expect(download.suggestedFilename()).toBe('Aneesh_Applied_Scientist_Resume.pdf')
 })

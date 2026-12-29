@@ -8,7 +8,7 @@ export const PROJECTS_FIXTURE = [
     summary: 'Rebuilt GPT-2 124M in PyTorch to see what every layer was doing.',
     stack: ['PyTorch'],
     tags: ['llm'],
-    repository_url: 'https://github.com/cris96spa',
+    repository_url: 'https://github.com/aneeshbose',
     demo_url: null,
     cover_image: null,
     published_at: '2026-01-01',

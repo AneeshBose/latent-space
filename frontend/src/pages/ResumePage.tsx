@@ -13,9 +13,9 @@ interface ContactLink {
 }
 
 const CONTACT_LINKS: readonly ContactLink[] = [
-  { name: 'email', label: 'cristian.c.spagnuolo@gmail.com', href: EXTERNAL_LINKS.email, external: false },
-  { name: 'github', label: 'cris96spa', href: EXTERNAL_LINKS.github, external: true },
-  { name: 'linkedin', label: 'cristian-c-spagnuolo', href: EXTERNAL_LINKS.linkedin, external: true },
+  { name: 'email', label: 'aneeshbose2296@gmail.com', href: EXTERNAL_LINKS.email, external: false },
+  { name: 'github', label: 'aneeshbose', href: EXTERNAL_LINKS.github, external: true },
+  { name: 'linkedin', label: 'aneeshbose', href: EXTERNAL_LINKS.linkedin, external: true },
 ]
 
 /**

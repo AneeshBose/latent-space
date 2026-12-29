@@ -19,7 +19,7 @@ def _fixture_service() -> ContentService:
             summary="A summary",
             stack=["Python"],
             tags=["x"],
-            repository_url="https://github.com/cris96spa/alpha",
+            repository_url="https://github.com/aneeshbose/alpha",
             published_at=date(2024, 1, 1),
             body_markdown="Alpha **body**.",
         ),
@@ -107,7 +107,7 @@ def test_get_project_detail_returns_rendered_body(client: TestClient):
     assert response.status_code == 200
     body = response.json()
     assert "<strong>body</strong>" in body["body_html"]
-    assert body["repository_url"].startswith("https://github.com/cris96spa/alpha")
+    assert body["repository_url"].startswith("https://github.com/aneeshbose/alpha")
 
 
 def test_get_unknown_project_returns_404(client: TestClient):

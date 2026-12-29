@@ -32,6 +32,6 @@ def test_drops_javascript_scheme_from_link_href():
 
 
 def test_preserves_safe_http_link_href():
-    html = render_markdown_to_safe_html("[gh](https://github.com/cris96spa)")
+    html = render_markdown_to_safe_html("[gh](https://github.com/aneeshbose)")
 
-    assert 'href="https://github.com/cris96spa"' in html
+    assert 'href="https://github.com/aneeshbose"' in html

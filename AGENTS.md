@@ -28,9 +28,9 @@ written to impress a recruiter.
 
 Do not invent biography, roles, dates, outcomes, or technical claims. Use:
 
-- the resume at `frontend/public/Cristian_C_Spagnuolo_CV.pdf` for roles, dates, and credentials;
-- <https://github.com/cris96spa> for projects and activity;
-- <https://www.linkedin.com/in/cristian-c-spagnuolo/> for background and activity.
+- the resume at `frontend/public/Aneesh_Applied_Scientist_Resume.pdf` for roles, dates, and credentials;
+- <https://github.com/aneeshbose> for projects and activity;
+- <https://linkedin.com/in/aneeshbose> for background and activity.
 
 If the sources are missing or ambiguous, write `TODO(content): ...`. A visible gap is
 better than a plausible hallucination.

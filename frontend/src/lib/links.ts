@@ -1,7 +1,7 @@
 export const EXTERNAL_LINKS = {
-  github: 'https://github.com/cris96spa',
-  linkedin: 'https://www.linkedin.com/in/cristian-c-spagnuolo/',
-  email: 'mailto:cristian.c.spagnuolo@gmail.com',
+  github: 'https://github.com/aneeshbose',
+  linkedin: 'https://linkedin.com/in/aneeshbose',
+  email: 'mailto:aneeshbose2296@gmail.com',
   /** The public model whose config the hero's diagram labels are taken from. */
   gpt2Model: 'https://huggingface.co/openai-community/gpt2',
   /** The Smol Training Playbook, whose hero banner the chat's opener replots (CC-BY 4.0). */
@@ -18,6 +18,6 @@ export const EXTERNAL_LINKS = {
  * résumé is core content and must not depend on backend readiness.
  */
 export const RESUME_PDF = {
-  path: '/Cristian_C_Spagnuolo_CV.pdf',
-  downloadName: 'Cristian_C_Spagnuolo_CV.pdf',
+  path: '/Aneesh_Applied_Scientist_Resume.pdf',
+  downloadName: 'Aneesh_Applied_Scientist_Resume.pdf',
 } as const

@@ -22,7 +22,7 @@ const PROJECT: Project = {
   summary: 'Rebuilt GPT-2 124M in PyTorch to see what every layer was doing.',
   stack: ['PyTorch'],
   tags: ['llm'],
-  repositoryUrl: 'https://github.com/cris96spa',
+  repositoryUrl: 'https://github.com/aneeshbose',
   demoUrl: null,
   coverImage: null,
   publishedAt: '2026-01-01',
