@@ -2,7 +2,7 @@ import { expect, test } from '@playwright/test'
 
 import { stubApi } from './fixtures/content'
 
-const NAV_LINKS = ['Projects', 'Writing', 'Resume']
+const NAV_LINKS = ['Projects', 'Resume']
 
 const MOBILE_VIEWPORTS = [
   { label: 'phone', width: 390, height: 844 },

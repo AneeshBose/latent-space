@@ -47,12 +47,6 @@ export function Header() {
             Projects
           </NavLink>
           <NavLink
-            to="/writing"
-            className={navLinkClassName}
-          >
-            Writing
-          </NavLink>
-          <NavLink
             to="/resume"
             className={navLinkClassName}
           >

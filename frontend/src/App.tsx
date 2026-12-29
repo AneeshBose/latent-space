@@ -14,9 +14,6 @@ const ProjectDetailPage = lazy(() =>
   import('./pages/ProjectDetailPage').then((m) => ({ default: m.ProjectDetailPage })),
 )
 const ResumePage = lazy(() => import('./pages/ResumePage').then((m) => ({ default: m.ResumePage })))
-const WritingPage = lazy(() =>
-  import('./pages/WritingPage').then((m) => ({ default: m.WritingPage })),
-)
 const NotFound = lazy(() => import('./pages/NotFound').then((m) => ({ default: m.NotFound })))
 
 function App() {
@@ -27,7 +24,6 @@ function App() {
         <Route path="projects" element={<ProjectsPage />} />
         <Route path="projects/:publicIdentifier" element={<ProjectDetailPage />} />
         <Route path="resume" element={<ResumePage />} />
-        <Route path="writing" element={<WritingPage />} />
         <Route path="*" element={<NotFound />} />
       </Route>
     </Routes>

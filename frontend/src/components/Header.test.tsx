@@ -16,7 +16,7 @@ describe('Header', () => {
   it('marks the active route link with aria-current="page"', () => {
     renderAt('/projects')
     expect(screen.getByRole('link', { name: 'Projects' })).toHaveAttribute('aria-current', 'page')
-    expect(screen.getByRole('link', { name: 'Writing' })).not.toHaveAttribute('aria-current')
+    expect(screen.getByRole('link', { name: 'Resume' })).not.toHaveAttribute('aria-current')
   })
 
   it('names its navigation landmark', () => {

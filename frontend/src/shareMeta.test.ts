@@ -30,7 +30,6 @@ describe('shareability metadata', () => {
     const sitemap = read('../public/sitemap.xml')
     expect(sitemap).toContain(`<loc>${CANONICAL_ORIGIN}/</loc>`)
     expect(sitemap).toContain(`<loc>${CANONICAL_ORIGIN}/projects</loc>`)
-    expect(sitemap).toContain(`<loc>${CANONICAL_ORIGIN}/writing</loc>`)
     expect(sitemap).toContain(`<loc>${CANONICAL_ORIGIN}/resume</loc>`)
   })
 })
