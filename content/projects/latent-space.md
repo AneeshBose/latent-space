@@ -17,7 +17,7 @@ tags:
   - fastapi
   - react
   - typescript
-repository_url: https://github.com/cris96spa/latent-space
+repository_url: https://github.com/AneeshBose/latent-space
 published_at: 2026-07-20
 draft: false
 ---
