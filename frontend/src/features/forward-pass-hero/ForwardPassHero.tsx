@@ -114,7 +114,7 @@ export function ForwardPassHero() {
   return (
     <section aria-labelledby="hero-heading" className="space-y-8">
       <div className="space-y-4">
-        <p className="font-mono text-xs tracking-widest text-muted uppercase">
+        <p className="font-mono text-xs tracking-widest text-fg uppercase">
           <TextLink
             href={EXTERNAL_LINKS.gpt2Model}
             target="_blank"
