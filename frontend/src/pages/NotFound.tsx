@@ -18,7 +18,9 @@ export function NotFound() {
         <p className="font-mono text-xs uppercase tracking-widest text-brand-700 dark:text-brand-300">
           404 · token not in vocabulary
         </p>
-        <h1 className="text-4xl font-semibold tracking-tight">This route never trained</h1>
+        <h1 className="text-4xl font-semibold tracking-tight ls-gradient-text">
+          This route never trained
+        </h1>
         <p className="text-muted">
           Nothing here answers to that URL - most likely hallucinated.
         </p>

@@ -79,7 +79,7 @@ export function ChatSection() {
         </p>
         <h2
           id="chat-heading"
-          className="text-4xl font-semibold tracking-tight sm:text-5xl"
+          className="text-4xl font-semibold tracking-tight sm:text-5xl ls-gradient-text"
         >
           {CHAT_COPY.title}
         </h2>

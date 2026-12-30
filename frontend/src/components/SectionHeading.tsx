@@ -17,7 +17,7 @@ export function SectionHeading({ eyebrow, title, className, children }: SectionH
           {eyebrow}
         </p>
       )}
-      <h2 className="text-2xl font-semibold tracking-tight">{title}</h2>
+      <h2 className="text-2xl font-semibold tracking-tight ls-gradient-text">{title}</h2>
       {children && <p className="max-w-2xl text-muted">{children}</p>}
     </div>
   )

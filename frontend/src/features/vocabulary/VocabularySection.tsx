@@ -50,7 +50,7 @@ export function VocabularySection() {
     <section aria-labelledby="vocabulary-heading" className="space-y-6">
       <div className="max-w-2xl space-y-3">
         <p className="font-mono text-xs uppercase tracking-widest text-muted">vocabulary</p>
-        <h2 id="vocabulary-heading" className="text-4xl font-semibold tracking-tight sm:text-5xl">
+        <h2 id="vocabulary-heading" className="text-4xl font-semibold tracking-tight sm:text-5xl ls-gradient-text">
           The tokens in my vocabulary
         </h2>
       </div>

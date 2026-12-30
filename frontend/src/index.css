@@ -261,3 +261,36 @@
 .dark .ls-answer.is-revealing .ls-word.is-head::after {
   color: var(--color-brand-400);
 }
+
+/* Gradient headline accent: a gradient clipped to the text. The solid `color` is the
+   fallback where `background-clip: text` is unsupported or colours are forced; the light
+   theme keeps every stop dark enough for large text (3:1) on white. */
+.ls-gradient-text {
+  color: var(--color-brand-600);
+  background-image: linear-gradient(
+    90deg,
+    var(--color-brand-800),
+    var(--color-brand-600) 55%,
+    #4f6bff
+  );
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.dark .ls-gradient-text {
+  color: var(--color-brand-400);
+  background-image: linear-gradient(
+    90deg,
+    var(--color-brand-100),
+    var(--color-brand-400) 55%,
+    #4f6bff
+  );
+}
+
+@media (forced-colors: active) {
+  .ls-gradient-text {
+    background-image: none;
+    -webkit-text-fill-color: currentColor;
+  }
+}

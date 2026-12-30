@@ -33,7 +33,7 @@ export function ResumePage() {
         <p className="font-mono text-xs uppercase tracking-widest text-brand-700 dark:text-brand-300">
           the formal version
         </p>
-        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">Resume</h1>
+        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl ls-gradient-text">Resume</h1>
         <p className="text-muted">
           Roles, dates, and grades... less fun than the rest of this site.
         </p>
@@ -61,7 +61,7 @@ export function ResumePage() {
       </object>
 
       <section aria-labelledby="contact-heading" className="max-w-2xl space-y-4">
-        <h2 id="contact-heading" className="text-2xl font-semibold tracking-tight">
+        <h2 id="contact-heading" className="text-2xl font-semibold tracking-tight ls-gradient-text">
           Get in touch
         </h2>
         <p className="text-muted">

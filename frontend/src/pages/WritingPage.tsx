@@ -50,7 +50,7 @@ export function WritingPage() {
         <p className="font-mono text-xs uppercase tracking-widest text-brand-700 dark:text-brand-300">
           training logs
         </p>
-        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">Writing</h1>
+        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl ls-gradient-text">Writing</h1>
         <p className="text-muted">
           Notes from the lab notebook - training runs, papers I couldn&rsquo;t stop thinking
           about, and the occasional LLM tangent. Published on Substack; the good bits land there

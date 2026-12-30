@@ -75,7 +75,7 @@ function ProjectBody({ project }: { project: ProjectDetail }) {
     <div className="space-y-6">
       <PageMeta title={`${project.title} - latent-space`} description={project.summary} />
       <header className="space-y-4">
-        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">{project.title}</h1>
+        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl ls-gradient-text">{project.title}</h1>
         <p className="text-lg text-muted">{project.summary}</p>
 
         {project.stack.length > 0 && (

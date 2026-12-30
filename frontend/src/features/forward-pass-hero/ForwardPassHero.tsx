@@ -126,7 +126,7 @@ export function ForwardPassHero() {
           {'·'} greedy decoding
         </p>
         <h1 id="hero-heading" className="text-4xl font-semibold tracking-tight sm:text-6xl">
-          Who is <span className="text-brand-600 dark:text-brand-400">Aneesh</span>?
+          Who is <span className="ls-gradient-text">Aneesh</span>?
         </h1>
       </div>
 

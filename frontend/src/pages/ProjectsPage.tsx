@@ -46,7 +46,7 @@ export function ProjectsPage() {
         <p className="font-mono text-xs uppercase tracking-widest text-brand-700 dark:text-brand-300">
           checkpoints
         </p>
-        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl">Projects</h1>
+        <h1 className="text-4xl font-semibold tracking-tight sm:text-5xl ls-gradient-text">Projects</h1>
         <p className="text-muted">
           Weights not included; the code is.
         </p>
