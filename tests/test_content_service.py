@@ -133,6 +133,18 @@ def test_chat_attachment_loads_from_frontmatter(tmp_path: Path):
     assert entries[0].attachment == "playbook-banner"
 
 
+def test_chat_moe_routing_attachment_loads_from_frontmatter(tmp_path: Path):
+    _write_project_file(
+        tmp_path / "chat",
+        "moe.md",
+        "---\nquestion: q\ncategory: c\norder: 0\nattachment: moe-routing\n---\nBody.",
+    )
+
+    entries = load_chat_entries_from_directory(tmp_path / "chat")
+
+    assert entries[0].attachment == "moe-routing"
+
+
 def test_chat_without_attachment_defaults_to_none(tmp_path: Path):
     _write_project_file(
         tmp_path / "chat",

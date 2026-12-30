@@ -9,7 +9,7 @@ const ENTRIES: readonly ChatEntry[] = [
   { publicIdentifier: 'attention-explained', question: 'Explain attention without the hand-waving.', category: 'concepts', answerHtml: '<p>...</p>' },
   { publicIdentifier: 'cheaper-inference', question: 'How do you actually make a model cheaper to run?', category: 'inference', answerHtml: '<p>...</p>' },
   { publicIdentifier: 'is-a-model-good', question: 'How do you know a model is actually good?', category: 'evals', answerHtml: '<p>...</p>' },
-  { publicIdentifier: 'teleport-mdp', question: 'What\'s the "Teleport MDP" (your thesis) about?', category: 'research', answerHtml: '<p>...</p>' },
+  { publicIdentifier: 'agentic-validation', question: 'What are your takeaways using agents in an enterprise setting?', category: 'research', answerHtml: '<p>...</p>' },
   { publicIdentifier: 'most-overrated', question: 'What\'s the most overrated thing in ML right now?', category: 'opinion', answerHtml: '<p>...</p>' },
   { publicIdentifier: 'off-the-clock', question: "What do you do when you're not staring at loss curves?", category: 'human', answerHtml: '<p>...</p>' },
   { publicIdentifier: 'can-i-see-your-resume', question: 'Can I see your résumé?', category: 'resume', answerHtml: '<p>...</p>' },
@@ -30,7 +30,7 @@ describe('matchChatEntry', () => {
     expect(matchPublicIdentifier('cv')).toBe('can-i-see-your-resume')
     expect(matchPublicIdentifier('quantization')).toBe('cheaper-inference')
     expect(matchPublicIdentifier('what do you do for fun')).toBe('off-the-clock')
-    expect(matchPublicIdentifier('tell me about the teleport mdp')).toBe('teleport-mdp')
+    expect(matchPublicIdentifier('tell me about agents in the enterprise')).toBe('agentic-validation')
   })
 
   it('is case- and diacritic-insensitive', () => {

@@ -3,6 +3,7 @@ import { useEffect, useRef } from 'react'
 import type { ChatEntry } from '../../lib/api'
 import { cn } from '../../lib/cn'
 import { PlaybookBanner } from '../loss-curve/PlaybookBanner'
+import { MoeRouting } from '../moe-routing/MoeRouting'
 import { CHAT_COPY } from './content'
 import { ResumeCard } from './ResumeCard'
 import { SuggestedPrompts } from './SuggestedPrompts'
@@ -68,6 +69,7 @@ export function ChatMessage({ turn, streaming, shown, onSuggestion }: ChatMessag
           <AnswerBody html={turn.revealHtml} streaming={streaming} shown={shown} />
           {turn.attachment === 'resume' && <ResumeCard />}
           {turn.attachment === 'playbook-banner' && <PlaybookBanner />}
+          {turn.attachment === 'moe-routing' && <MoeRouting />}
           {turn.variant === 'fallback' && turn.suggestions.length > 0 && (
             <SuggestedPrompts
               className="mt-3"

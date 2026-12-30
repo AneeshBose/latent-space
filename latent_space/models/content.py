@@ -15,7 +15,7 @@ PublicIdentifier = Annotated[
 
 # A rich, non-text widget rendered beneath a chat answer. Declared in the answer's
 # frontmatter so the mapping lives with the content, not in the frontend.
-AnswerAttachment = Literal["resume", "playbook-banner"]
+AnswerAttachment = Literal["resume", "playbook-banner", "moe-routing"]
 
 
 class Project(BaseModel):

@@ -38,8 +38,8 @@ const CATEGORY_SYNONYMS: Readonly<Record<string, readonly string[]>> = {
     'ablation', 'ablations', 'year',
   ],
   research: [
-    'thesis', 'teleport', 'teleportation', 'mdp', 'curriculum', 'rl', 'reinforcement',
-    'research', 'master', 'masters', 'horizon',
+    'agentic', 'agent', 'agents', 'enterprise', 'takeaways', 'autonomy', 'tools', 'tool', 'loop', 'validation', 'validate', 'walmart', 'catalog', 'items',
+    'variant', 'variants', 'research', 'work',
   ],
   opinion: [
     'overrated', 'overhyped', 'hype', 'hyped', 'hot', 'take', 'opinion', 'unpopular',
