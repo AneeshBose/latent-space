@@ -1,7 +1,7 @@
 export const CHAT_COPY = {
   eyebrow: 'my answers · temperature 0',
   title: 'Ask me things',
-  name: 'Chat Cri-PT',
+  name: 'Aneesh\'s ChatGPT',
   composerLabel: 'Ask a question',
   composerPlaceholder: 'Ask something, or tap a prompt…',
   send: 'Send',
@@ -21,11 +21,11 @@ export const THINKING_HOOKS: Readonly<Record<string, string>> = {
   'attention-explained': 'softmax(QKᵀ/√dₖ)…',
   'cheaper-inference': 'quantizing weights → fp8…',
   'is-a-model-good': 'running the non-regression suite…',
-  'teleport-mdp': 'truncating the horizon…',
+  'agentic-validation': 'closing the agent loop…',
   'most-overrated': 'denoising the hype…',
   'off-the-clock': 'unloading weights from VRAM…',
   'can-i-see-your-resume': 'rendering resume.tex → PDF…',
-  'read-of-the-year': 'pulling 29 loss curves from the playbook…',
+  'read-of-the-year': 'routing tokens to the top-k experts…',
 }
 
 export const FALLBACK_HOOK = 'searching the context window…'

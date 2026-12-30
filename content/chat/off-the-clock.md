@@ -5,10 +5,8 @@ order: 8
 draft: false
 ---
 
-Motorcycles, mostly - long rides with my special backpack (my girlfriend, she approved
-this sentence), pointed at somewhere we haven't been. Travel in general; a Japan trip is
-loading.
+Travel and sports, mostly - northern lights in Norway, cherry blossoms in Japan, skydiving in Dubai -  are all 
+in the bucket list after visiting 10 countries. I am also an avid table tennis, badminton and pickleball player, having represented my school and college in a few of these racket sports. 
 
-Otherwise: videogames, anime and manga, and an inability to leave any system un-optimized.
-Table football is my drug - the radar down the page is not a joke, it's a disclosure. Food, the
-gym, and being a nerd about all of it.
+Otherwise: anime and chess, and an inability to leave a system un-optimized.
+Gradually trying to get better at chess, but slowly realizing how insanely tough it is! (Don't ask me my ELO)
