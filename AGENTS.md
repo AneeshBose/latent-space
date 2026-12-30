@@ -108,7 +108,7 @@ gate the bio, projects, or resume behind JavaScript or animation completion.
 - Build mobile-first semantic HTML with keyboard navigation, visible focus, WCAG AA
   contrast, useful alternative text, and reduced-motion support.
 - Use Tailwind CSS v4 tokens defined in `frontend/src/index.css`. Preserve the established
-  sky-blue brand palette, visualization accents, the `sweep-*` chart series hues, the
+  violet brand palette, visualization accents, the `sweep-*` chart series hues, the
   off-brand `token-*` tokenizer highlight, semantic theme colors, self-hosted Inter and
   JetBrains Mono fonts, and `ls-theme` contract between `index.html` and `src/lib/theme.ts`.
 - Check both themes before calling visual work done. A low-alpha wash of a mid-tone over a

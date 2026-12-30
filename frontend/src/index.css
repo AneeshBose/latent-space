@@ -9,17 +9,18 @@
   --font-sans: 'Inter Variable', system-ui, -apple-system, sans-serif;
   --font-mono: 'JetBrains Mono Variable', ui-monospace, 'SFMono-Regular', 'Menlo', monospace;
 
-  /* Brand: sky-blue lead. The signature hue; a full tint/shade scale. */
-  --color-brand-50: #f0f9ff;
-  --color-brand-100: #e0f2fe;
-  --color-brand-200: #bae6fd;
-  --color-brand-300: #7dd3fc;
-  --color-brand-400: #38bdf8;
-  --color-brand-500: #0ea5e9;
-  --color-brand-600: #0284c7;
-  --color-brand-700: #0369a1;
-  --color-brand-800: #075985;
-  --color-brand-900: #0c4a6e;
+  /* Brand: violet lead. The signature hue; a full tint/shade scale. 700 carries CTA/body
+     accents (>= 6.8:1 on white); 600 is large-text-only. */
+  --color-brand-50: #f7f4ff;
+  --color-brand-100: #ede7ff;
+  --color-brand-200: #ddd0ff;
+  --color-brand-300: #c6b3ff;
+  --color-brand-400: #a68bff;
+  --color-brand-500: #8b6cff;
+  --color-brand-600: #6f4ff0;
+  --color-brand-700: #5a3dd6;
+  --color-brand-800: #4630a8;
+  --color-brand-900: #33257a;
 
   /* Viz accents: complementary warms/violets so attention vs. activation read
      clearly in the forward-pass hero and token-flow motifs (task 07). */
@@ -70,11 +71,11 @@
 }
 
 .dark {
-  --surface-background: #0b1220;
-  --surface-panel: #0f1a2e;
-  --surface-fg: #e2e8f0;
-  --surface-muted: #94a3b8;
-  --surface-border: #1e293b;
+  --surface-background: #0a0814;
+  --surface-panel: #110e1f;
+  --surface-fg: #ece8fa;
+  --surface-muted: #a29bba;
+  --surface-border: #251f3d;
   color-scheme: dark;
 }
 

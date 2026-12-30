@@ -1,7 +1,7 @@
 # frontend
 
 The latent-space web client: Vite + React + TypeScript, talking to the FastAPI backend
-over a small HTTP boundary. It has a visual identity (Tailwind CSS v4, a sky-blue design-token
+over a small HTTP boundary. It has a visual identity (Tailwind CSS v4, a violet design-token
 system, light/dark themes, and an app shell), the forward-pass hero, and the ablation-sweep
 loss curve on the home route. The scripted chat comes later.
 

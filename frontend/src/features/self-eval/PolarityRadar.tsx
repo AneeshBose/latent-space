@@ -13,17 +13,17 @@ function cssVar(name: string): string {
   return getComputedStyle(document.documentElement).getPropertyValue(name).trim()
 }
 
-// One hue per polarity, picked per theme: strengths wear the brand blue, quirks wear amber. A
+// One hue per polarity, picked per theme: strengths wear the brand violet, quirks wear amber. A
 // low-alpha wash tuned for a light panel disappears over a dark one, so each theme gets its own
 // line and fill. Plotly draws to its own canvas and cannot read the tree-shaken Tailwind
 // `brand-*`/`attention-*` tokens.
 const RADAR_COLORS = {
   light: {
-    positive: { line: '#0284c7', fill: 'rgba(2, 132, 199, 0.16)' },
+    positive: { line: '#5a3dd6', fill: 'rgba(90, 61, 214, 0.16)' },
     negative: { line: '#d97706', fill: 'rgba(217, 119, 6, 0.16)' },
   },
   dark: {
-    positive: { line: '#38bdf8', fill: 'rgba(56, 189, 248, 0.22)' },
+    positive: { line: '#a68bff', fill: 'rgba(166, 139, 255, 0.22)' },
     negative: { line: '#fbbf24', fill: 'rgba(251, 191, 36, 0.20)' },
   },
 } as const
