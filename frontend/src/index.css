@@ -276,6 +276,11 @@
   -webkit-background-clip: text;
   background-clip: text;
   -webkit-text-fill-color: transparent;
+  /* The gradient only paints inside the element's box, and a heading's line box (line-height
+     1 at `sm:text-5xl`) is shorter than its glyphs, so descenders like the "j" in "Projects"
+     would be clipped. Padding extends the painted box; the side padding covers overhang. */
+  padding-block: 0.06em 0.16em;
+  padding-inline: 0.04em;
 }
 
 .dark .ls-gradient-text {
