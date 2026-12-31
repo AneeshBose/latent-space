@@ -42,7 +42,7 @@ const html = `<!doctype html><html><head><style>
   <div class="card">
     <div class="mark">&gt;_ latent-space</div>
     <div class="name">Aneesh Bose</div>
-    <div class="tagline"><b>Senior Applied Scientist</b> · part portfolio, part lab<br/>notebook, part applied-ML performance art.</div>
+    <div class="tagline"><b>Applied Scientist</b> · part portfolio, part lab<br/>notebook, part applied-ML performance art.</div>
   </div>
 </body></html>`
 
