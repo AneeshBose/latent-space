@@ -1,5 +1,6 @@
 export const EXTERNAL_LINKS = {
   github: 'https://github.com/aneeshbose',
+  originalRepository: 'https://github.com/cris96spa/latent-space',
   linkedin: 'https://linkedin.com/in/aneeshbose',
   email: 'mailto:aneeshbose2296@gmail.com',
   /** The public model whose config the hero's diagram labels are taken from. */

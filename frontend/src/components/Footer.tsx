@@ -11,6 +11,17 @@ export function Footer() {
         <p className="font-mono text-xs">
           © {year} Aneesh Bose ·{' '}
           <span className="text-brand-700 dark:text-brand-400">no weights were harmed</span>
+          <br />
+          Forked from{' '}
+          <TextLink
+            href={EXTERNAL_LINKS.originalRepository}
+            target="_blank"
+            rel="noreferrer noopener"
+            className="font-mono"
+          >
+            latent-space
+          </TextLink>{' '}
+          by Cristian Spagnuolo
         </p>
         <nav className="flex items-center gap-4" aria-label="Social">
           <TextLink
