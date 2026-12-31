@@ -114,7 +114,7 @@ gate the bio, projects, or resume behind JavaScript or animation completion.
 - Check both themes before calling visual work done. A low-alpha wash of a mid-tone over a
   light panel disappears entirely over a dark one, so tints need a `dark:` variant rather
   than one opacity that "should" work for both.
-- Aneesh has a red-green colour-vision deficiency. Never encode a distinction in hue
+- Never encode a distinction in hue
   alone: separate states by lightness, shape, or an outline as well, and keep two tints
   that must be told apart out of the same narrow hue band.
 - Reuse the primitives in `frontend/src/components/`; `TokenChip` is the recurring token
