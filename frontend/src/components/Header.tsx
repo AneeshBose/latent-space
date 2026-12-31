@@ -33,7 +33,7 @@ export function Header() {
             {'>_'}
           </span>
           <span className="text-lg font-semibold tracking-tight">
-            latent<span className="text-brand-700 dark:text-brand-400">-space</span>
+            my<span className="text-brand-700 dark:text-brand-400">-vector-space</span>
           </span>
         </Link>
         <nav
