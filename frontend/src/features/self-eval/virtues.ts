@@ -79,7 +79,7 @@ export const ENGINEERING_VIRTUES: readonly EngineeringVirtue[] = [
     axisLabel: 'Knowledge<br>seeker',
     rating: 10,
     caption:
-      'Infinite recursion: every paper answered pushes three more onto the stack. No base case.',
+      'Infinite recursion: every paper answered pushes three more onto the stack.',
     polarity: 'positive',
   },
   {
