@@ -1,5 +1,5 @@
 ---
-title: latent-space (this site)
+title: my-vector-space (this site)
 summary: >-
   The site rendering this sentence. A FastAPI + React portfolio that animates a GPT-2 forward
   pass and streams the bio token by token, because a PDF resume cannot do a forward pass.

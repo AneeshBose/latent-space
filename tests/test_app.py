@@ -33,7 +33,7 @@ def test_root_returns_name_and_version(client: TestClient):
 
     assert response.status_code == 200
     body = response.json()
-    assert body["name"] == "latent-space"
+    assert body["name"] == "my-vector-space"
     assert isinstance(body["version"], str) and body["version"]
 
 

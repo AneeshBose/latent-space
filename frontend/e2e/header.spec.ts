@@ -39,7 +39,7 @@ for (const viewport of MOBILE_VIEWPORTS) {
     test('keeps the wordmark on one line', async ({ page }) => {
       await stubApi(page)
       await page.goto('/')
-      const wordmark = page.getByRole('link', { name: 'latent-space, home' })
+      const wordmark = page.getByRole('link', { name: 'my-vector-space, home' })
       // Two lines of a 28px-tall mark would clear 40px; one line cannot.
       const box = await wordmark.boundingBox()
       expect(box?.height ?? 0).toBeLessThan(40)

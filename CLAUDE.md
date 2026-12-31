@@ -1,6 +1,6 @@
-# latent-space
+# my-vector-space
 
-latent-space is Aneesh Bose's personal site: part portfolio, part lab notebook,
+my-vector-space is Aneesh Bose's personal site: part portfolio, part lab notebook,
 part applied-ML performance art. It should answer "Who is Aneesh and what does he
 build?" in a voice that a PDF resume cannot.
 

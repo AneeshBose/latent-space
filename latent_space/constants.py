@@ -1,4 +1,4 @@
-APPLICATION_NAME = "latent-space"
+APPLICATION_NAME = "my-vector-space"
 DISTRIBUTION_NAME = "latent-space"
 ALLOWED_ORIGINS = ["http://localhost:5173"]
 

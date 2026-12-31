@@ -40,9 +40,9 @@ const html = `<!doctype html><html><head><style>
   .tagline b { color: #ece8fa; font-weight: 500; }
 </style></head><body>
   <div class="card">
-    <div class="mark">&gt;_ latent-space</div>
+    <div class="mark">&gt;_ my-vector-space</div>
     <div class="name">Aneesh Bose</div>
-    <div class="tagline"><b>Applied Scientist</b> · part portfolio, part lab<br/>notebook, part applied-ML performance art.</div>
+    <div class="tagline"><b>Applied Scientist</b> · shipped systems, scratchpad notes, and convincing matrices to behave in production.</div>
   </div>
 </body></html>`
 

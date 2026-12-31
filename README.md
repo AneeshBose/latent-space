@@ -1,6 +1,6 @@
 [![Live site](https://img.shields.io/badge/live-aneeshbose.vercel.app-2ea043?style=flat-square&logo=vercel&logoColor=white)](https://aneeshbose.vercel.app/) [![Documentation](https://img.shields.io/badge/docs-GitHub%20Pages-blue?style=flat-square&logo=github)](https://aneeshbose.github.io/latent-space/)
 
-# latent-space
+# my-vector-space
 
 Aneesh Bose's personal site: part portfolio, part lab notebook, part applied-ML
 performance art. It answers "Who is Aneesh and what does he build?" in a voice a PDF

@@ -26,7 +26,7 @@ export function Header() {
         <Link
           to="/"
           className="inline-flex items-center gap-2 whitespace-nowrap"
-          aria-label="latent-space, home"
+          aria-label="my-vector-space, home"
         >
           <img src="/favicon.png" alt="" aria-hidden="true" className="size-7" />
           <span className="font-mono text-sm text-brand-500" aria-hidden="true">

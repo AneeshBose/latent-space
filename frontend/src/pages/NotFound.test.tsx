@@ -14,7 +14,7 @@ describe('NotFound', () => {
 
   it('shows the logo with a text alternative', () => {
     renderInApp(<NotFound />)
-    expect(screen.getByAltText('latent-space')).toBeInTheDocument()
+    expect(screen.getByAltText('my-vector-space')).toBeInTheDocument()
   })
 
   it('has no automatically-detectable accessibility violations', async () => {
