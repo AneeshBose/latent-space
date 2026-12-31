@@ -28,7 +28,7 @@ export function Header() {
           className="inline-flex items-center gap-2 whitespace-nowrap"
           aria-label="my-vector-space, home"
         >
-          <img src="/favicon.png" alt="" aria-hidden="true" className="size-7" />
+          <img src="/favicon.svg" alt="" aria-hidden="true" className="size-7" />
           <span className="font-mono text-sm text-brand-500" aria-hidden="true">
             {'>_'}
           </span>
